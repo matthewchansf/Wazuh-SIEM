@@ -63,11 +63,11 @@ Wazuh is used to detect, alert, and provide visibility into these events, mimick
 ## 📸 Dashboard Examples
 
 ### Infrastructure Visibility
-![Wazuh Agents](Images/Wazuh-Agents.png)  
+![Wazuh Agents](Image/Wazuh-Agents.png)  
 *Monitoring endpoint status and system health*
 
 ### Security Alerts & Detection
-![Wazuh Alerts](Images/Wazuh-Security-Alerts.png)  
+![Wazuh Alerts](Image/Wazuh-Security-Alerts.png)  
 *Analyzing alerts with MITRE ATT&CK mapping*
 
 ---

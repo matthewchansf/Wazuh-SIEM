@@ -73,7 +73,33 @@ Wazuh is used to detect, alert, and provide visibility into these events, mimick
 ---
 
 ## 📁 Repository Structure
-
+wazuh-siem-lab/
+├── README.md                          #Project overview
+├── deployment/
+│   ├── install_wazuh.sh              #Automated install script
+│   └── agent_setup.md                #Agent installation steps
+├── configs/
+│   ├── ossec.conf                    #Main Wazuh configuration
+│   ├── custom_rules.xml              #Custom detection rules
+│   └── decoders/
+│       └── custom_decoders.xml       #Custom log parsing (optional)
+├── screenshots/
+│   ├── dashboard.png                 #Wazuh dashboard
+│   ├── alerts_view.png               #Alert details
+│   └── agent_status.png              #Agent connection proof
+├── detections/
+│   └── ssh_bruteforce.md             #Detection breakdown
+├── logs/
+│   └── ssh_bruteforce_alert.json     #Sample alert log
+├── incident-reports/
+│   └── INCIDENT-001-ssh-bruteforce.md #Investigation report
+├── integrations/
+│   └── (optional future scripts)     #Threat intel integrations
+└── docs/
+    ├── architecture.md               #System design
+    ├── troubleshooting.md            #Issues + fixes
+    └── detection_guide.md            #How rules were created
+    
 ## 👨‍💻 Author
 Matthew Chan  
 Aspiring SOC Tier 1 Analyst | IT & Security Enthusiast

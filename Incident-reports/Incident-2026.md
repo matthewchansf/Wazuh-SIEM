@@ -32,12 +32,13 @@ This incident was triggered by multiple **file integrity checksum changes** dete
 - **Alert Levels:**  
   - Integrity Changes: Level 7 (High)  
   - Sudo Execution: Level 4  
-  - Login Events: Level 3  
-![Wazuh Dashboard](Image/Wazuh-Security-Alerts.png)
+  - Login Events: Level 3
 
 - **Log Sources:**  
   - File Integrity Monitoring (FIM)  
   - Linux Authentication Logs  
+
+![Wazuh Dashboard](../Image/Wazuh-Security-Alerts.png)
 
 ---
 

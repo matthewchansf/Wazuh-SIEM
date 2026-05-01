@@ -19,8 +19,7 @@ Unlike a basic lab setup, this project focuses on **practical security workflows
 - **Wazuh Manager** – Centralized detection and correlation engine  
 - **Wazuh Agents** – Endpoint telemetry collection (Windows/Linux)  
 - **Elastic Stack (Kibana/Elasticsearch)** – Data visualization and analysis  
-- **VMware ESXI (VMs)** – Lab infrastructure  
-- **Threat Intelligence Integrations** – VirusTotal, AbuseIPDB  
+- **VMware ESXI (VMs)** – Lab infrastructure    
 
 ---
 

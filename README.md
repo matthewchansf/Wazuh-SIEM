@@ -1,13 +1,13 @@
-# 🛡️ Wazuh SIEM Homelab – SOC Simulation Project
+# Wazuh SIEM Homelab – SOC Simulation Project
 
-## 📌 Overview
+## Overview
 This project showcases a hands-on **SIEM deployment using Wazuh** designed to replicate a real-world Security Operations Center (SOC). The environment is built to practice **threat detection, log analysis, and incident triage** across both Windows and Linux systems.
 
 Unlike a basic lab setup, this project focuses on **practical security workflows**, including alert investigation, rule tuning, and endpoint monitoring.
 
 ---
 
-## 🎯 Project Goals
+## Project Goals
 - Build a functional SIEM environment from the ground up  
 - Monitor endpoint activity and analyze security logs  
 - Detect and investigate suspicious behavior  
@@ -15,7 +15,7 @@ Unlike a basic lab setup, this project focuses on **practical security workflows
 
 ---
 
-## 🧰 Technology Stack
+## Technology Stack
 - **Wazuh Manager** – Centralized detection and correlation engine  
 - **Wazuh Agents** – Endpoint telemetry collection (Windows/Linux)  
 - **Elastic Stack (Kibana/Elasticsearch)** – Data visualization and analysis  
@@ -24,7 +24,7 @@ Unlike a basic lab setup, this project focuses on **practical security workflows
 
 ---
 
-## 🏗️ Lab Architecture
+## Lab Architecture
 - Central Wazuh server deployed in a virtualized environment  
 - Multiple endpoints generating logs and security events  
 - Centralized logging pipeline for ingestion and analysis  
@@ -32,7 +32,7 @@ Unlike a basic lab setup, this project focuses on **practical security workflows
 
 ---
 
-## 🚨 Detection Scenario: Suspicious Authentication Activity
+## Detection Scenario: Suspicious Authentication Activity
 This lab includes simulated attack behavior such as:
 - Repeated failed login attempts (brute force patterns)  
 - Unauthorized access attempts  
@@ -42,7 +42,7 @@ Wazuh is used to detect, alert, and provide visibility into these events, mimick
 
 ---
 
-## 🔍 Key Capabilities
+## Key Capabilities
 - Real-time log monitoring and alerting  
 - Event correlation across multiple systems  
 - File Integrity Monitoring (FIM)  
@@ -51,7 +51,7 @@ Wazuh is used to detect, alert, and provide visibility into these events, mimick
 
 ---
 
-## 🧪 Skills Demonstrated
+## Skills Demonstrated
 - SIEM deployment and configuration  
 - Log analysis and alert triage  
 - Basic incident investigation  
@@ -60,7 +60,7 @@ Wazuh is used to detect, alert, and provide visibility into these events, mimick
 
 ---
 
-## 📸 Dashboard Examples
+## Dashboard Examples
 
 ### Infrastructure Visibility
 ![Wazuh Agents](Image/Wazuh-Agents.png)  
@@ -72,7 +72,7 @@ Wazuh is used to detect, alert, and provide visibility into these events, mimick
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 wazuh-siem-lab/
 ├── README.md                          #Project overview
 ├── deployment/
